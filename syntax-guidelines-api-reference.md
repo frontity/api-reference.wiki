@@ -1,0 +1,1 @@
+# Syntax guidelines for Frontity API Reference documentation

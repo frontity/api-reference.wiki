@@ -1,1 +1,1 @@
-- [How to document Frontity API Reference](how-document-api-reference)
+- [How to document Frontity API Reference](syntax-guidelines-api-reference.md)
