@@ -1,1 +1,1 @@
-Welcome to the api-reference wiki!
+- [How to document Frontity API Reference](how-document-api-reference)
