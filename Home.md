@@ -1,1 +1,1 @@
-- [Syntax guidelines for Frontity API Reference documentation](Syntax-guidelines-for-API-reference-docs)
+- [Guidelines for Frontity API Reference documentation](Guidelines-for-API-reference-docs)
