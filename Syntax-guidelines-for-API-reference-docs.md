@@ -85,7 +85,7 @@ Arguments of function will be preferably documented using tables with a recommen
   
 - **Name** field will describe the name of the field (real or symbolic)
   - If the name is symbolic (arguments of a function doesn't really have a name, their identified by position) it will be displayed with *italic* font
-  - If the name is real (keys ob an object) it will be displayed with normal font
+  - If the name is real (keys in an object) it will be displayed with normal font
   
 - If the argument is required the **Name** will be in **bold**
 
