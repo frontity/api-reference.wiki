@@ -48,7 +48,7 @@ A typical structure for a method include the following sections
 - Return value
 - Example
 
-> *[Check example](https://github.com/frontity/api-reference/blob/master/docs-api/frontity-packages/features-packages/wp-source.md#table-of-contents)*
+> *[Check example](https://github.com/frontity/api-reference/blob/master/docs-api/frontity-packages/features-packages/wp-source.md#librariessourceapiget)*
 
 #### Syntax
 
