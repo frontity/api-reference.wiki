@@ -1,1 +1,2 @@
+- [Code Releases Documentation Workflow ](Code-Releases)
 - [Guidelines for Frontity API Reference documentation](Guidelines-for-API-reference-docs)
