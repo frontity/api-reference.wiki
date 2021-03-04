@@ -8,6 +8,7 @@ For every new feature, bug fixing or code update that requires a change in the d
 - The Feature Discussion is updated with a Section "Final Implementation" where the details to understand and use the feature are explained
 - **An issue for documenting the feature is created** in the [API Reference repository](https://github.com/frontity/api-reference/issues) with the following info:
   - Related code PR link
+  - Related Final Implementation link
   - Related community forum posts or feature discussions links
   - Any other info that can help in the documentation task
   - Labels
