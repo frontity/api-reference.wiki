@@ -2,10 +2,10 @@ Frontity keeps the docs updated with the [latest features released](https://gith
 
 > This is the community discussion regarding this topic: [**Code <-> Documentation workflow**](https://community.frontity.org/t/code-documentation-workflow/1633)
 
-For every new feature, bug fixing or code update that requires a change in the docs, this is the workflow to follow on both the code repository (**code PR**) and the docs repostitory (**docs Issue**):
+For every new feature, bug fixing, or code update that requires a change in the docs, this is the workflow to follow on both the code repository (**code PR**) and the docs repository (**docs Issue**):
 
 - The Pull Request with the Feature is merged
-- The Feature Discussion is updated with a Section "Final Implementation" (like this [one](https://community.frontity.org/t/301-redirects-stored-in-wordpress-database/3032/33)) where the details to understand and use the feature are explained
+- The Feature Discussion is updated with a Section "Final Implementation" (like this [one](https://community.frontity.org/t/301-redirects-stored-in-wordpress-database/3032/33)) where the details to understand and use the feature are explained. You can use [this template](https://community.frontity.org/t/read-before-adding-new-features/853/7).
 - **An issue for documenting the feature is created** in the [API Reference repository](https://github.com/frontity/api-reference/issues) with the following info:
   - Related code PR link
   - Related Final Implementation link
